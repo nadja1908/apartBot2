@@ -68,7 +68,6 @@
       "/en/for-rent/apartment-den-haag",
       "/en/for-rent/apartment-den-haag/1e-van-der-kunstraat",
       "/en/for-rent/apartment-den-haag/cartesiusstraat/apartment-2420212",
-      "/en/for-rent/apartment-den-haag/gedempte-gracht",
       "/en/for-rent/apartment-den-haag/goeverneurlaan",
       "/en/for-rent/apartment-den-haag/herengracht",
       "/en/for-rent/apartment-den-haag/lutherse-burgwal",
@@ -77,6 +76,7 @@
       "/en/for-rent/apartment-den-haag/stamkartplein",
       "/en/for-rent/apartment-den-haag/van-der-woudendijk",
       "/en/for-rent/apartment-den-haag/wateringsestraat",
+      "/en/for-rent/apartment-den-haag/zusterstraat",
       "/en/for-rent/apartment-katwijk",
       "/en/for-rent/apartment-leiden",
       "/en/for-rent/apartment-leiden/julianastraat/apartment-2416850",
@@ -102,20 +102,20 @@
       "/en/aanbod"
     ],
     "Rotterdam Apartments": [
+      "/en/for-rent/rotterdam/apartment/baan-10992",
       "/en/for-rent/rotterdam/apartment/ebenhaezerstraat-10213",
       "/en/for-rent/rotterdam/apartment/grotemarkt-11736",
       "/en/for-rent/rotterdam/apartment/herman-robbersstraat-10027",
-      "/en/for-rent/rotterdam/apartment/karel-doormanstraat-11445",
       "/en/for-rent/rotterdam/apartment/kobelaan-10763",
-      "/en/for-rent/rotterdam/apartment/sichemstraat-8994",
+      "/en/for-rent/rotterdam/apartment/kralingse-plaslaan-2813",
       "/en/for-rent/rotterdam/apartment/spangesekade-11132",
       "/en/for-rent/rotterdam/apartment/statenweg-11732",
       "/en/for-rent/rotterdam/apartment/stationssingel-7769",
       "/en/for-rent/rotterdam/apartment/witte-de-withstraat-11737",
       "/en/for-rent/rotterdam/room/mijnsherenplein-11051",
+      "/en/for-rent/rotterdam/studio/eendrachtsweg-8602",
       "/en/for-rent/rotterdam/studio/kasteelweg-7059",
       "/en/for-rent/schiedam/apartment/westvest-11534",
-      "/en/for-rent/schiedam/family-house/stephensonstraat-9317",
       "/en/for-rent/schiedam/room/amperestraat-11543"
     ],
     "Avenir Vastgoed": [
@@ -304,9 +304,9 @@
       "/en/listings/van-lumeystraat-110-den-haag.html"
     ],
     "Pararius Den Haag": [
-      "/apartment-for-rent/den-haag/0910bb3a/amperestraat",
       "/apartment-for-rent/den-haag/09f453fb/javastraat",
       "/apartment-for-rent/den-haag/0dac3038/spui",
+      "/apartment-for-rent/den-haag/15d57374/haverkamp",
       "/apartment-for-rent/den-haag/1d8cca19/dirk-buserf",
       "/apartment-for-rent/den-haag/2666f612/van-hoytemastraat",
       "/apartment-for-rent/den-haag/28007e48/wolweversgaarde",
