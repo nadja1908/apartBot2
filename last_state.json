@@ -82,7 +82,6 @@
       "/en/for-rent/apartment-den-haag/van-der-woudendijk",
       "/en/for-rent/apartment-katwijk",
       "/en/for-rent/apartment-leiden",
-      "/en/for-rent/apartment-leiden/julianastraat/apartment-2424343",
       "/en/for-rent/apartment-leiden/oude-singel/apartment-2425089",
       "/en/for-rent/apartment-leiden/verdistraat/apartment-2425028",
       "/en/for-rent/apartment-pijnacker",
@@ -91,6 +90,7 @@
       "/en/for-rent/apartment-voorschoten",
       "/en/for-rent/apartment-zoetermeer",
       "/en/for-rent/apartment-zoetermeer/nederlandlaan/apartment-2421078",
+      "/en/for-rent/apartment-zoetermeer/pierre-kemphove/apartment-2425302",
       "/en/for-rent/furnished-apartments-den-haag",
       "/en/for-rent/long-term-rentals-den-haag",
       "/en/for-rent/room-den-haag",
@@ -100,9 +100,7 @@
       "/en/for-rent/student-housing-den-haag",
       "/en/for-rent/studio-den-haag"
     ],
-    "Immovita": [
-      "/en/aanbod"
-    ],
+    "Immovita": [],
     "Rotterdam Apartments": [
       "/en/for-rent/oud-beijerland/apartment/hooizolder-11742",
       "/en/for-rent/oud-beijerland/family-house/hooizolder-11741",
@@ -112,13 +110,13 @@
       "/en/for-rent/rotterdam/apartment/grotemarkt-11736",
       "/en/for-rent/rotterdam/apartment/korenaarstraat-11630",
       "/en/for-rent/rotterdam/apartment/rijsoordstraat-9424",
-      "/en/for-rent/rotterdam/apartment/stationssingel-7769",
       "/en/for-rent/rotterdam/apartment/tochtstraat-11733",
       "/en/for-rent/rotterdam/apartment/wilhelminakade-11426",
       "/en/for-rent/rotterdam/apartment/witte-de-withstraat-11737",
       "/en/for-rent/rotterdam/room/mijnsherenplein-11051",
       "/en/for-rent/rotterdam/villa/lamsrustlaan-11653",
-      "/en/for-rent/s-gravenhage/apartment/stadhoudersplantsoen-7891"
+      "/en/for-rent/s-gravenhage/apartment/stadhoudersplantsoen-7891",
+      "/en/for-rent/schiedam/room/amperestraat-11543"
     ],
     "Avenir Vastgoed": [
       "/aanbod/aangekocht",
@@ -158,8 +156,8 @@
       "/wonen/aanbod/stadhouderslaan-80-f-s-gravenhage-se120265",
       "/wonen/aanbod/sumatrastraat-269-pp-8-0-ong-s-gravenhage-se119453",
       "/wonen/aanbod/vrederustlaan-385-s-gravenhage-se122212",
-      "/wonen/aanbod/watertorenlaan-45-voorburg-se121720",
-      "/wonen/aanbod/zeesluisweg-50-d-s-gravenhage-se122289"
+      "/wonen/aanbod/zeesluisweg-50-d-s-gravenhage-se122289",
+      "/wonen/aanbod/zeesluisweg-58-r-s-gravenhage-se122305"
     ],
     "Karens Real Estate": [
       "/woningaanbod"
