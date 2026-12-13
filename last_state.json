@@ -100,7 +100,9 @@
       "/en/for-rent/student-housing-den-haag",
       "/en/for-rent/studio-den-haag"
     ],
-    "Immovita": [],
+    "Immovita": [
+      "/en/aanbod"
+    ],
     "Rotterdam Apartments": [
       "/en/for-rent/oud-beijerland/apartment/hooizolder-11742",
       "/en/for-rent/oud-beijerland/family-house/hooizolder-11741",
