@@ -3,6 +3,7 @@
   "sources": {
     "Woonzeker Den Haag (filter)": [
       "slug:beeklaan-84-a",
+      "slug:bilderdijkstraat-6-b",
       "slug:heemskerckstraat-17-kamer-5",
       "slug:herschelstraat-52-a",
       "slug:larensestraat-160-voorzijde",
@@ -11,23 +12,22 @@
       "slug:regentesselaan-183-e",
       "slug:regentesselaan-335-b",
       "slug:valkenboslaan-102-c",
-      "slug:valkenboslaan-280",
       "slug:valkenboslaan-47",
       "slug:wolweversgaarde-767"
     ],
     "Woonzeker Den Haag (filter page 2)": [
-      "slug:beeklaan-84-a",
-      "slug:de-heemstraat-192",
-      "slug:frederik-hendriklaan-184-a",
+      "slug:archimedesstraat-62",
+      "slug:de-constant-rebecquestraat-1-1",
+      "slug:heemskerckstraat-17-kamer-5",
       "slug:larensestraat-160-voorzijde",
       "slug:noord-west-buitensingel-6-f",
-      "slug:nunspeetlaan-366",
+      "slug:obrechtstraat-203",
       "slug:regentesselaan-183-e",
       "slug:schelpkade-7",
-      "slug:valkenboslaan-280",
-      "slug:van-kinsbergenstraat-108",
+      "slug:stokroosstraat-245",
       "slug:van-speijkstraat-7-a",
-      "slug:wolweversgaarde-767"
+      "slug:vlaskamp-386",
+      "slug:westeinde-68-b"
     ],
     "Rental Rotterdam Den Haag (max €1500)": [
       "/woningaanbod/huur/den-haag/laakweg/22-g",
@@ -289,10 +289,11 @@
       "/apartment-for-rent/den-haag/22b0b069/lutherse-burgwal",
       "/apartment-for-rent/den-haag/27ffc0c0/apeldoornselaan",
       "/apartment-for-rent/den-haag/31044f97/marnixstraat",
-      "/apartment-for-rent/den-haag/38b6c15e/laakweg",
       "/apartment-for-rent/den-haag/4a5ca906/jan-van-nassaustraat",
       "/apartment-for-rent/den-haag/4be53f3a/escamplaan",
+      "/apartment-for-rent/den-haag/4c843c87/laan-copes-van-cattenburch",
       "/apartment-for-rent/den-haag/4f632aef/zuiderparklaan",
+      "/apartment-for-rent/den-haag/5443b6d8/bilderdijkstraat",
       "/apartment-for-rent/den-haag/5c1a7f04/nassauplein",
       "/apartment-for-rent/den-haag/64e6b55d/clioplein",
       "/apartment-for-rent/den-haag/698a3414/stationsplein",
