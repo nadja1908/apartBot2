@@ -65,7 +65,7 @@
       "/en/for-rent/apartment-berkel-en-rodenrijs",
       "/en/for-rent/apartment-delft/houttuinen/apartment-2420396",
       "/en/for-rent/apartment-den-haag",
-      "/en/for-rent/apartment-den-haag/1e-van-der-kunstraat",
+      "/en/for-rent/apartment-den-haag/buijs-ballotstraat",
       "/en/for-rent/apartment-den-haag/buijs-ballotstraat/apartment-2428078",
       "/en/for-rent/apartment-den-haag/gedempte-burgwal/apartment-2424541",
       "/en/for-rent/apartment-den-haag/muzenstraat/apartment-2424440",
@@ -73,11 +73,11 @@
       "/en/for-rent/apartment-den-haag/rederserf",
       "/en/for-rent/apartment-den-haag/regentesselaan/apartment-2427138",
       "/en/for-rent/apartment-den-haag/soestdijksekade",
-      "/en/for-rent/apartment-den-haag/stamkartplein",
       "/en/for-rent/apartment-den-haag/ter-heijdestraat",
       "/en/for-rent/apartment-den-haag/usselincxstraat/apartment-2428168",
       "/en/for-rent/apartment-den-haag/van-den-boschstraat/apartment-2427419",
       "/en/for-rent/apartment-den-haag/van-der-woudendijk",
+      "/en/for-rent/apartment-den-haag/vlamingstraat",
       "/en/for-rent/apartment-den-haag/witte-de-withstraat",
       "/en/for-rent/apartment-katwijk",
       "/en/for-rent/apartment-leiden",
@@ -102,6 +102,7 @@
     "Rotterdam Apartments": [
       "/en/for-rent/rotterdam/apartment/bergweg-11747",
       "/en/for-rent/rotterdam/apartment/bergweg-11749",
+      "/en/for-rent/rotterdam/apartment/ebenhaezerstraat-10213",
       "/en/for-rent/rotterdam/apartment/hoogstraat-10262",
       "/en/for-rent/rotterdam/apartment/houtlaan-11069",
       "/en/for-rent/rotterdam/apartment/jufferstraat-8659",
@@ -113,7 +114,6 @@
       "/en/for-rent/rotterdam/apartment/schiekade-11752",
       "/en/for-rent/rotterdam/room/slotboomstraat-10642",
       "/en/for-rent/rotterdam/room/slotboomstraat-11745",
-      "/en/for-rent/s-gravenhage/apartment/stadhoudersplantsoen-7891",
       "/en/for-rent/vlaardingen/apartment/schiedamseweg-11719"
     ],
     "Avenir Vastgoed": [
@@ -258,7 +258,8 @@
     ],
     "Expata": [
       "/en-gb/woning-aanbod",
-      "/woning-aanbod"
+      "/woning-aanbod",
+      "/woning-aanbod.md"
     ],
     "Funda Den Haag (koop)": [],
     "Funda Delft (koop)": [],
